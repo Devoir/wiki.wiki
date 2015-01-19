@@ -1,4 +1,4 @@
-[Home](https://github.com/devoir/wiki/wiki)<br />
+[**Home**](https://github.com/devoir/wiki/wiki)<br />
 [Ideas](https://github.com/devoir/wiki/wiki/Ideas)<br />
 [API](https://github.com/devoir/wiki/wiki/API)<br />
 [Server](https://github.com/devoir/wiki/wiki/Server)<br />
