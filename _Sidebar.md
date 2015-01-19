@@ -1,1 +1,7 @@
-[link](https://github.com/devoir/wiki/wiki)
+[Home](https://github.com/devoir/wiki/wiki)
+[Ideas](https://github.com/devoir/wiki/wiki/Ideas)
+[API](https://github.com/devoir/wiki/wiki/API)
+[Server](https://github.com/devoir/wiki/wiki/Server)
+[Web App](https://github.com/devoir/wiki/wiki/Web-App)
+[Android](https://github.com/devoir/wiki/wiki/Android)
+[iOS](https://github.com/devoir/wiki/wiki/iOS)
