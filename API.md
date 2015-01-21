@@ -17,6 +17,13 @@ PUT /users/{userID}
 Parameters: userID, username, password, email   
 Updates the specified user   
 
+POST /login   
+Parameters: username, password   
+Logs in a user   
+
+POST /logout   
+Logs out the user   
+
 ##Calendars
 GET /calendars   
 Parameters: userID   
@@ -57,4 +64,4 @@ Updates the specified task
 
 DELETE /calendars/{calendarID}/tasks/{taskID}   
 Parameters: userID, calendarID   
-Deletes the specified task  
+Deletes the specified task
