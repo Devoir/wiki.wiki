@@ -28,7 +28,7 @@ What we want:
 - * = required (first iteration)
 
 ##Server##
-   * Handle iCal processing (Skylar found an ical module for Node.js)
+   * Handle iCal processing (Skyler found an ical module for Node.js)
    * Data storage - PostgreSQL
    * Only would really need two tables - one with user id, feed url, and name. The other would have a UID for each assignment, some kind of state, and any other information we might want to include. 
    * Authentication?
