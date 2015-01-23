@@ -1,1 +1,1 @@
-Org Chart
+[Org Chart] (https://github.com/Devoir/wiki/wiki/Org-Chart)
