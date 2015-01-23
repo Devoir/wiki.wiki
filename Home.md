@@ -1,6 +1,6 @@
 # Devoir Project Wiki
 
-[Team Deliverables] (https://github.com/Devior/wiki/wiki/Team-Deliverables)
+[Team Deliverables](https://github.com/Devoir/wiki/wiki/Team-Deliverables)
 
 
 ### Groups
