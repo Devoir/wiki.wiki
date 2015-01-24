@@ -62,10 +62,16 @@ What we want:
 
 ##Web Page##
    * Same as mobile apps
+   * Authentication (Start with Google Oauth)
+   * Supports 3 different views
+   * Current date is highlighted
+   * Current homework displayed.
+   * Enter/Edit Homeworks
+   * [Design Mockup](https://docs.google.com/presentation/d/1bpRhcB4Mw9wdQlRtNLd1vTsPi7I7QuIa5Kzl8l3eL58/edit#slide=id.g6c9f81806_075)
 
 **Framework:**
-   * AngularJs
-   * PHP
+   * HTML, Javascript, ANgularJS(?)
+
 
 
 ##Features##
