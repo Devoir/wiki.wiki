@@ -2,7 +2,7 @@
 
 ##Users
 GET /users   
-Parameters: userID   
+Parameters: userID, token   
 Returns a list of all users. For use by admin only.   
 
 POST /users   
@@ -10,11 +10,11 @@ Parameters: username, password, email
 Creates a new user   
 
 GET /users/{userID}   
-Parameters: userID   
+Parameters: userID, token   
 Returns the specified user   
 
 PUT /users/{userID}   
-Parameters: userID, username, password, email   
+Parameters: userID, token, username, password, email   
 Updates the specified user   
 
 POST /login   
@@ -26,32 +26,32 @@ Logs out the user
 
 ##Calendars
 GET /calendars   
-Parameters: userID   
+Parameters: userID, token   
 Returns a list of the user's calendars
 
 POST /calendars   
-Parameters: userID, calendarName, iCalendarURL   
+Parameters: userID, token, name, icalId, icalFeed, color, visible   
 Creates a new calendar   
 
 GET /calendars/{calendarID}   
-Parameters: userID   
+Parameters: userID, token   
 Returns the specified calendar   
 
 PUT /calendars/{calendarID}   
-Parameters: userID, calendarName, iCalendarURL   
+Parameters: userID, token, name, icalId, icalFeed, color, visible   
 Updates the specified calendar   
 
 DELETE /calendars/{calendarID}   
-Parameters: userID   
+Parameters: userID, token   
 Deletes the specified calendar   
 
 ##Tasks
 GET /calendars/{calendarID}/tasks   
-Parameters: userID, calendarID   
+Parameters: userID, token, calendarID   
 Returns all the tasks for a particular calendar   
 
 POST /calendars/{calendarID}/tasks   
-Parameters: userID, calendarID, taskName, dueDate, completed   
+Parameters: userID, token, name, calendarID, taskName, dueDate, completed   
 Creates a new task belonging to the specified calendar   
 
 GET /calendars/{calendarID}/tasks/{taskID}   
