@@ -1,6 +1,6 @@
 #Devoir API
 
-##Users
+###Users
 **GET /api/users**   
 Parameters: NONE  
 Returns a list of all users. For use by admin only.   
@@ -24,47 +24,47 @@ Logs in a user
 **POST /api/logout**   
 Logs out the user   
 
-##Courses
-GET /api/courses   
+###Courses
+**GET /api/courses**   
 Parameters: userID   
 Returns a list of the user's calendars
 
-POST /api/courses   
+**POST /api/courses**   
 Parameters: userID, name, color, visible    
-or
+or    
 Parameters: icalFeed   
 Imports the course if there is an icalFeed    
 else, create a course from information provided    
 
-GET /api/courses/{courseID}   
+**GET /api/courses/{courseID}**   
 Parameters: userID   
 Returns the specified calendar   
 
-PUT /api/courses/{courseID}   
+**PUT /api/courses/{courseID}**   
 Parameters: userID, name, color, visible, icalFeed   
 Updates the specified calendar   
 
-DELETE /api/courses/{courseID}   
+**DELETE /api/courses/{courseID}**   
 Parameters: userID   
 Deletes the specified calendar   
 
-##Tasks
-GET /api/courses/{courseID}/tasks   
+###Tasks
+**GET /api/courses/{courseID}/tasks**   
 Parameters: NONE   
 Returns all the tasks for a particular calendar   
 
-POST /api/courses/{courseID}/tasks   
+**POST /api/courses/{courseID}/tasks**   
 Parameters: userID, name, description, startDate, endDate, completed, visible (optional)  
 Creates a new task belonging to the specified calendar   
 
-GET /api/tasks/{taskID}   
+**GET /api/tasks/{taskID}**   
 Parameters: NONE   
 Returns the specified task   
 
-PUT /api/tasks/{taskID}   
+**PUT /api/tasks/{taskID}**   
 Parameters: userID, name, description, startDate, endDate, completed, visible (optional)  
 Updates the specified task   
 
-DELETE /api/tasks/{taskID}   
+**DELETE /api/tasks/{taskID}**   
 Parameters: userID   
 Deletes the specified task
