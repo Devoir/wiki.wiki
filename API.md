@@ -6,7 +6,7 @@ Parameters: NONE
 Returns a list of all users. For use by admin only.   
 
 POST /users   
-Parameters: username, password, email   
+Parameters: username, email   
 Creates a new user   
 
 GET /users/{userID}   
@@ -54,14 +54,14 @@ POST /courses/{courseID}/tasks
 Parameters: userID, name, description, startDate, endDate, completed, visible (optional)  
 Creates a new task belonging to the specified calendar   
 
-GET /courses/{courseID}/tasks/{taskID}   
+GET /tasks/{taskID}   
 Parameters: NONE   
 Returns the specified task   
 
-PUT /courses/{courseID}/tasks/{taskID}   
+PUT /tasks/{taskID}   
 Parameters: userID, name, description, startDate, endDate, completed, visible (optional)  
 Updates the specified task   
 
-DELETE /courses/{courseID}/tasks/{taskID}   
+DELETE /tasks/{taskID}   
 Parameters: userID   
 Deletes the specified task
