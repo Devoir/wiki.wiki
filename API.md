@@ -1,67 +1,70 @@
 #Devoir API
 
 ##Users
-GET /users   
+GET /api/users   
 Parameters: NONE  
 Returns a list of all users. For use by admin only.   
 
-POST /users   
+POST /api/users   
 Parameters: username, email   
 Creates a new user   
 
-GET /users/{userID}   
+GET /api/users/{userID}   
 Parameters: userID, token   
 Returns the specified user   
 
-PUT /users/{userID}   
+PUT /api/users/{userID}   
 Parameters: userID, token, username, password, email   
 Updates the specified user   
 
-POST /login   
+POST /api/login   
 Parameters: email, access_token, (optional) refresh_token   
 Logs in a user   
 
-POST /logout   
+POST /api/logout   
 Logs out the user   
 
 ##Courses
-GET /courses   
+GET /api/courses   
 Parameters: userID   
 Returns a list of the user's calendars
 
-POST /courses   
-Parameters: userID, name, color, visible, icalFeed   
-Creates a new calendar   
+POST /api/courses   
+Parameters: userID, name, color, visible, 
+or
+Parameters: icalFeed   
+If there is an icalFeed that course will be imported    
+else, create a course from information provided    
 
-GET /courses/{courseID}   
+GET /api/courses/{courseID}   
 Parameters: userID   
 Returns the specified calendar   
 
-PUT /courses/{courseID}   
+PUT /api/courses/{courseID}   
 Parameters: userID, name, color, visible, icalFeed   
 Updates the specified calendar   
 
-DELETE /courses/{courseID}   
+DELETE /api/courses/{courseID}   
 Parameters: userID   
 Deletes the specified calendar   
 
 ##Tasks
-GET /courses/{courseID}/tasks   
+GET /api/courses/{courseID}/tasks   
 Parameters: NONE   
 Returns all the tasks for a particular calendar   
 
-POST /courses/{courseID}/tasks   
+POST /api/courses/{courseID}/tasks   
 Parameters: userID, name, description, startDate, endDate, completed, visible (optional)  
 Creates a new task belonging to the specified calendar   
 
-GET /tasks/{taskID}   
+GET /api/tasks/{taskID}   
 Parameters: NONE   
 Returns the specified task   
 
-PUT /tasks/{taskID}   
+PUT /api/tasks/{taskID}   
 Parameters: userID, name, description, startDate, endDate, completed, visible (optional)  
 Updates the specified task   
 
-DELETE /tasks/{taskID}   
+DELETE /api/tasks/{taskID}   
 Parameters: userID   
 Deletes the specified task
