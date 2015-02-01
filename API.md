@@ -1,6 +1,8 @@
 #Devoir API
 
-###Users
+***
+
+#Users
 **GET /api/users**   
 Parameters: NONE  
 Returns a list of all users. For use by admin only.   
@@ -24,7 +26,7 @@ Logs in a user
 **POST /api/logout**   
 Logs out the user   
 
-###Courses
+#Courses
 **GET /api/courses**   
 Parameters: userID   
 Returns a list of the user's calendars
@@ -48,7 +50,7 @@ Updates the specified calendar
 Parameters: userID   
 Deletes the specified calendar   
 
-###Tasks
+#Tasks
 **GET /api/courses/{courseID}/tasks**   
 Parameters: NONE   
 Returns all the tasks for a particular calendar   
