@@ -32,7 +32,7 @@ Parameters: userID
 Returns a list of the user's calendars
 
 **POST /api/courses**   
-Parameters: userID, name, color, visible, (optional) icalFeed    
+Parameters: userID, name, color, visible    
 Imports the course if there is an icalFeed    
 else, create a course from information provided    
 
@@ -56,6 +56,10 @@ Returns all the tasks for a particular calendar
 **POST /api/courses/{courseID}/tasks**   
 Parameters: userID, name, description, startDate, endDate, completed, visible (optional)  
 Creates a new task belonging to the specified calendar   
+
+**POST /api/courses/{courseID}/tasks/import**   
+Parameters: icalFeed  
+Imports events from icalendar into course
 
 **GET /api/tasks/{taskID}**   
 Parameters: NONE   
