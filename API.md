@@ -1,27 +1,27 @@
 #Devoir API
 
 ##Users
-GET /api/users   
+**GET /api/users**   
 Parameters: NONE  
 Returns a list of all users. For use by admin only.   
 
-POST /api/users   
+**POST /api/users**   
 Parameters: username, email   
 Creates a new user   
 
-GET /api/users/{userID}   
+**GET /api/users/{userID}**   
 Parameters: userID, token   
 Returns the specified user   
 
-PUT /api/users/{userID}   
+**PUT /api/users/{userID}**   
 Parameters: userID, token, username, password, email   
 Updates the specified user   
 
-POST /api/login   
+**POST /api/login**   
 Parameters: email, access_token, (optional) refresh_token   
 Logs in a user   
 
-POST /api/logout   
+**POST /api/logout**   
 Logs out the user   
 
 ##Courses
@@ -31,7 +31,7 @@ Returns a list of the user's calendars
 
 POST /api/courses   
 Parameters: userID, name, color, visible    
-- or -
+or
 Parameters: icalFeed   
 Imports the course if there is an icalFeed    
 else, create a course from information provided    
