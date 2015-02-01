@@ -30,10 +30,10 @@ Parameters: userID
 Returns a list of the user's calendars
 
 POST /api/courses   
-Parameters: userID, name, color, visible, 
-or
+Parameters: userID, name, color, visible    
+- or -
 Parameters: icalFeed   
-If there is an icalFeed that course will be imported    
+Imports the course if there is an icalFeed    
 else, create a course from information provided    
 
 GET /api/courses/{courseID}   
