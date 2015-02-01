@@ -2,7 +2,7 @@
 
 ##Users
 GET /users   
-Parameters: userID, token   
+Parameters: NONE  
 Returns a list of all users. For use by admin only.   
 
 POST /users   
@@ -18,50 +18,50 @@ Parameters: userID, token, username, password, email
 Updates the specified user   
 
 POST /login   
-Parameters: username, password   
+Parameters: email, access_token, (optional) refresh_token   
 Logs in a user   
 
 POST /logout   
 Logs out the user   
 
-##Calendars
-GET /calendars   
-Parameters: userID, token   
+##Courses
+GET /courses   
+Parameters: userID   
 Returns a list of the user's calendars
 
-POST /calendars   
-Parameters: userID, token, name, icalId, icalFeed, color, visible   
+POST /courses   
+Parameters: userID, name, color, visible, icalFeed   
 Creates a new calendar   
 
-GET /calendars/{calendarID}   
-Parameters: userID, token   
+GET /courses/{courseID}   
+Parameters: userID   
 Returns the specified calendar   
 
-PUT /calendars/{calendarID}   
-Parameters: userID, token, name, icalId, icalFeed, color, visible   
+PUT /courses/{courseID}   
+Parameters: userID, name, color, visible, icalFeed   
 Updates the specified calendar   
 
-DELETE /calendars/{calendarID}   
-Parameters: userID, token   
+DELETE /courses/{courseID}   
+Parameters: userID   
 Deletes the specified calendar   
 
 ##Tasks
-GET /calendars/{calendarID}/tasks   
-Parameters: userID, token, calendarID   
+GET /courses/{courseID}/tasks   
+Parameters: NONE   
 Returns all the tasks for a particular calendar   
 
-POST /calendars/{calendarID}/tasks   
-Parameters: userID, token, name, calendarID, taskName, dueDate, completed   
+POST /courses/{courseID}/tasks   
+Parameters: userID, name, description, startDate, endDate, completed, visible (optional)  
 Creates a new task belonging to the specified calendar   
 
-GET /calendars/{calendarID}/tasks/{taskID}   
-Parameters: userID, calendarID   
+GET /courses/{courseID}/tasks/{taskID}   
+Parameters: NONE   
 Returns the specified task   
 
-PUT /calendars/{calendarID}/tasks/{taskID}   
-Parameters: userID, calendarID, taskName, dueDate, completed   
+PUT /courses/{courseID}/tasks/{taskID}   
+Parameters: userID, name, description, startDate, endDate, completed, visible (optional)  
 Updates the specified task   
 
-DELETE /calendars/{calendarID}/tasks/{taskID}   
-Parameters: userID, calendarID   
+DELETE /courses/{courseID}/tasks/{taskID}   
+Parameters: userID   
 Deletes the specified task
