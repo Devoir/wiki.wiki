@@ -19,9 +19,9 @@ Returns the specified user
 Parameters: userID, token, username, password, email   
 Updates the specified user   
 
-**POST /api/login**   
-Parameters: email, access_token, (optional) refresh_token   
-Logs in a user   
+**GET /auth/google**   
+Parameters: none    
+The request will be redirected to Google for authentication   
 
 **POST /api/logout**   
 Logs out the user   
