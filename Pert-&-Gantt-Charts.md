@@ -1,5 +1,5 @@
-# Pert Chart [(pdf)] (https://github.com/Devoir/wiki/raw/master/Team%20Deliverables/devoir-requirements.pdf)
+# Pert Chart [(pdf)] (https://github.com/Devoir/wiki/raw/master/Team%20Deliverables/devoir-GroupPert - New Page.png)
 ![](https://raw.githubusercontent.com/Devoir/wiki/master/Team%20Deliverables/devoir-GroupPert%20-%20New%20Page.png)
 
-# Gantt Chart
+# Gantt Chart [(pdf)] (https://github.com/Devoir/wiki/raw/master/Team%20Deliverables/gantt-chart.png)
 ![](https://raw.githubusercontent.com/Devoir/wiki/master/Team%20Deliverables/gantt-chart.png)
