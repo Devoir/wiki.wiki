@@ -4,3 +4,5 @@
 
 [Requirements Document (pdf)] (https://github.com/Devoir/wiki/raw/master/Team%20Deliverables/devoir-requirements.pdf)
 
+[Pert & Gantt Charts] (https://github.com/Devoir/wiki/wiki/Pert-&-Gantt-Charts)
+
