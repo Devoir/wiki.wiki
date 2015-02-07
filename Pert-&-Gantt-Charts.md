@@ -3,3 +3,6 @@
 
 # Gantt Chart [(link)] (https://github.com/Devoir/wiki/raw/master/Team%20Deliverables/gantt-chart.png)
 ![](https://raw.githubusercontent.com/Devoir/wiki/master/Team%20Deliverables/gantt-chart.png)
+
+# Key [(link)] (https://github.com/Devoir/wiki/raw/master/Team%20Deliverables/key.png)
+![](https://raw.githubusercontent.com/Devoir/wiki/master/Team%20Deliverables/key.png)
