@@ -6,5 +6,6 @@
 
 [Pert & Gantt Charts] (https://github.com/Devoir/wiki/wiki/Pert-&-Gantt-Charts)
 
-[Design Document] (https://docs.google.com/document/d/1bV7wOeuEa8C-INrWpf1S6hFmFhDgDed3tkZJSg_jXYo/edit?usp=sharing)
+<!--[Design Document] (https://docs.google.com/document/d/1bV7wOeuEa8C-INrWpf1S6hFmFhDgDed3tkZJSg_jXYo/edit?usp=sharing)-->
 
+[Design Document (pdf)] (https://github.com/Devoir/wiki/raw/master/Team%20Deliverables/design-doc.pdf)
