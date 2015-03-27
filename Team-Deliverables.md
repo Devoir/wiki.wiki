@@ -11,3 +11,5 @@
 [Design Document (pdf)] (https://github.com/Devoir/wiki/raw/master/Team%20Deliverables/design-doc.pdf)
 
 [Test Plan (pdf)] (https://github.com/Devoir/wiki/raw/master/Team%20Deliverables/DevoirTestPlan.pdf)
+
+[Code Review] (https://github.com/Devoir/wiki/wiki/Code-Review)
