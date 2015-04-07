@@ -1,1 +1,1 @@
-Done.
+We did 50 minutes of code review and 10 minutes of post-mordem.
